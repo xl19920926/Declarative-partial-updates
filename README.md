@@ -1,5 +1,3 @@
-# Declarative-partial-updates
-Declarative partial updates Demo
 动机:
 网络早已不再是最初的静态 以文档为导向的媒体 现代富 Web 应用被所有人广泛使用 原因有很多 从通信 购买 消费富媒体内容到管理我们复杂的生活
 
